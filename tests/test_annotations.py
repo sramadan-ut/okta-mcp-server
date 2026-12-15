@@ -69,7 +69,7 @@ class TestReadTools:
         assert annotations_for(tool, TOOL_SCOPE_REGISTRY[tool]).destructiveHint is not None
 
     def test_there_are_read_tools_to_check(self):
-        assert len(READ_TOOLS) == 47
+        assert len(READ_TOOLS) == 53
 
 
 class TestDestructiveTools:
